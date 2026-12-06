@@ -1,6 +1,6 @@
 # Missing Keypoint Imputation for Sign Language Recognition
 
-Code for the paper **"Evaluating Missing Keypoint Imputation Methods for Lightweight Sign Language Recognition Under Partial Occlusion"** (`paper/Research_Paper.pdf`).
+Code for the research project **"Evaluating Missing Keypoint Imputation Methods for Lightweight Sign Language Recognition Under Partial Occlusion"**.
 
 We study what happens when some hand landmarks are missing (for example, a hand partly hidden from the camera) in keypoint-based American Sign Language (ASL) recognition. We hide 20% of the keypoint coordinates, fill them in with four imputation methods, and measure how well a Random Forest still recognizes the signs.
 
@@ -78,6 +78,5 @@ To run it locally instead, install `requirements.txt`, remove the Google Drive c
 ```
 asl_keypoint_imputation.ipynb   full pipeline with outputs
 figures/                        confusion matrices and learning curves
-paper/Research_Paper.pdf        the paper
 requirements.txt
 ```
